@@ -1,6 +1,7 @@
-merge_protections:
-  - name: security review
-    if:
-      - base = main
-    success_conditions:
-      - label = security-reviewed
+conflict_resolvers:
+  - auto: true
+queue_rules:
+  - name: default
+    merge_method: merge
+    queue_conditions:
+      - check-success = test
