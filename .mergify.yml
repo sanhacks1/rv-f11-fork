@@ -3,6 +3,6 @@ merge_protections_settings:
 merge_protections:
   - name: ci
     if:
-      - base ~= ^(main|control-)
+      - base = main
     success_conditions:
       - check-success = test
